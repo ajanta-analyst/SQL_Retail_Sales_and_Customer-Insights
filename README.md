@@ -9,11 +9,11 @@ An SQL-driven analytics project for a global retailer that uncovers **sales tren
 ## Dashboard
 - **Dashboard (view/download):** _https://drive.google.com/file/d/16o-tOf98_pp7OuCL1HLAn9WyBYPg2wOP/view?usp=drive_link_
 
-- [
+
 
 ![Image](https://github.com/user-attachments/assets/04f47f05-ea87-4954-b693-b99e2edf064c)
 
-](url)
+
 
 
 ## Table of Contents
